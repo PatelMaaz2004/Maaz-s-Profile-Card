@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maaz Patel's Profile Card</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #e0f7fa, #fdfcfb, #fce4ec);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .card {
+      position: relative;
+      width: 450px;
+      max-width: 95%;
+      padding: 60px 30px 130px;
+      border-radius: 25px;
+      background: #ffffff;
+      border: 1px solid #dfe6e9;
+      box-shadow: 0 0 30px rgba(0, 0, 0, 0.05);
+      text-align: center;
+    }
+
+    .status-dot {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #4caf50;
+      box-shadow: 0 0 8px #81c784;
+    }
+
+    .user-photo {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #007bff;
+      box-shadow: 0 0 15px rgba(0, 123, 255, 0.2);
+      margin-bottom: 15px;
+    }
+
+    h2 {
+      font-size: 26px;
+      margin-bottom: 10px;
+      color: #2d3436;
+    }
+
+    .tagline {
+      font-size: 15px;
+      color: #636e72;
+      font-style: italic;
+      margin-bottom: 20px;
+    }
+
+    .contact-note {
+      color: #2d3436;
+      font-size: 15px;
+      font-weight: 500;
+      background: #e3f2fd;
+      border-radius: 8px;
+      padding: 8px 0;
+      box-shadow: 0 0 8px rgba(0, 123, 255, 0.2);
+      margin-bottom: 15px;
+    }
+
+    .download-cv {
+      display: inline-block;
+      margin-bottom: 20px;
+      padding: 10px 22px;
+      color: #fff;
+      font-weight: bold;
+      background: #007bff;
+      border-radius: 30px;
+      text-decoration: none;
+      box-shadow: 0 4px 12px rgba(0, 123, 255, 0.4);
+      transition: transform 0.3s ease, background 0.3s ease;
+    }
+
+    .download-cv:hover {
+      background: #0056b3;
+      transform: scale(1.05);
+    }
+
+    .icons {
+      position: absolute;
+      bottom: 20px;
+      left: 0;
+      right: 0;
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .icon-link {
+      font-size: 24px;
+      color: #007bff;
+      border: 2px solid #007bff;
+      border-radius: 50%;
+      padding: 12px;
+      transition: transform 0.3s ease, background-color 0.3s ease;
+    }
+
+    .icon-link:hover {
+      transform: scale(1.2);
+      background-color: rgba(0, 123, 255, 0.1);
+    }
+
+    @media (max-width: 500px) {
+      .card {
+        padding-bottom: 140px;
+      }
+
+      .user-photo {
+        width: 120px;
+        height: 120px;
+      }
+
+      h2 {
+        font-size: 22px;
+      }
+
+      .tagline, .contact-note {
+        font-size: 13px;
+      }
+
+      .icon-link {
+        font-size: 20px;
+        padding: 10px;
+      }
+
+      .download-cv {
+        font-size: 14px;
+        padding: 8px 16px;
+      }
+    }
+
+    footer {
+      position: absolute;
+      bottom: 5px;
+      width: 100%;
+      text-align: center;
+      font-size: 14px;
+      color: #636e72;
+    }
+
+    footer a {
+      color: #007bff;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="status-dot"></div>
+    <img src="p1.jpg" alt="Photo of Maaz Patel" class="user-photo" />
+    <h2>Maaz Patel</h2>
+    <p class="tagline">• Web Developer • Web Designer •</p>
+    <p class="contact-note">To connect with me, click the links below</p>
+
+    <a href="Maaz-resume.pdf" class="download-cv" target="_blank" download>📄 Download Resume</a>
+
+    <div class="icons">
+  <a href="https://wa.me/918291602423" target="_blank" class="icon-link"><i class="fab fa-whatsapp"></i></a>
+  <a href="https://www.instagram.com/_maaz_.zx" target="_blank" class="icon-link"><i class="fab fa-instagram"></i></a>
+  <a href="https://www.linkedin.com/in/maaz-patel-8b5051306" target="_blank" class="icon-link"><i class="fab fa-linkedin"></i></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=patelmaaz2014@gmail.com" target="_blank" class="icon-link"><i class="fas fa-envelope"></i></a>
+</div>
+  </div>
+
+  <footer>
+    Developed by 
+    <a href="https://kuddus1654.github.io/sk-ml" target="_blank">MAAZ PATEL</a>
+  </footer>
+</body>
+</html>
